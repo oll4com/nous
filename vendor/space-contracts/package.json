@@ -1,0 +1,19 @@
+{
+  "name": "@space/contracts",
+  "version": "0.2.5",
+  "private": true,
+  "type": "module",
+  "description": "Vendored from /srv/space/var/worktrees/space/wt-mx9ayriq-d6bcea/packages/contracts at e4d6e68150 2026-12-04T18:16:06Z by scripts/sync-contracts.mjs; do not edit.",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts"
+    },
+    "./*": {
+      "types": "./dist/*.d.ts",
+      "default": "./dist/*.js"
+    }
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}

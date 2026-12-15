@@ -1,0 +1,22 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.oll4.spaceapp.nous'
+version = '0.1.0'
+
+android {
+  namespace "expo.modules.nousdecidekey"
+  defaultConfig {
+    versionCode 1
+    versionName '0.1.0'
+  }
+}
+
+dependencies {
+  // The same BiometricPrompt library expo-local-authentication already brings.
+  implementation "androidx.biometric:biometric:1.2.0-alpha04"
+  // Play Integrity standard requests (MASVS L2 RESILIENCE-1/2/4); asked for only with a Cloud project number (src/lib/integrity.ts).
+  implementation "com.google.android.play:integrity:1.6.0"
+}

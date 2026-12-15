@@ -1,0 +1,62 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules
+
+# Expo
+.expo/
+dist/
+dist-demo/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+example
+
+# generated native folders
+/ios
+/android
+
+# Native projects come from expo prebuild
+/android
+/ios
+
+# Gradle output of the local module
+modules/*/android/build/
+
+# Firebase config and keys stay outside the repository (docs/versions.md)
+google-services*.json
+*.keystore
+*.secret*
+
+# Recorded API answers for the previews: written by npm run preview:api (scripts/preview-api.mts) before each preview
+preview-api/
+preview-api-done/
+# The real-data preview export (EXPO_PUBLIC_PREVIEW_QUERY): built from the operator's snapshot, never committed
+dist-real/
